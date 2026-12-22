@@ -3,7 +3,7 @@ resource "helm_release" "keda" {
   repository = var.repository
   chart      = "keda"
   namespace  = var.namespace
-  version    = "2.21.1"
+  version    = "2.21.2"
 
   values = [
     yamlencode({
